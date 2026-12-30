@@ -1,0 +1,1 @@
+A PHP library for managing users, operators, owners, contacts, zones, locations, authentication, access levels, and password recovery. It provides contact validation, login and logout workflows, grouping and assignments, blocking and activity tracking, geographic data, email/SMS notifications, and MVC administration interfaces.
